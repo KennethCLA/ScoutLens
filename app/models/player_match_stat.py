@@ -18,4 +18,5 @@ class PlayerMatchStat(Base):
     __table_args__ = (
         Index("ix_player_match_stats_player_id", "player_id"),
         Index("ix_player_match_stats_match_id", "match_id"),
+        Index("ix_player_match_stats_player_match", "player_id", "match_id"),
     )

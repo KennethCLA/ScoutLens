@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Phase%201-Complete-22c55e?style=flat-square" />
   <img src="https://img.shields.io/badge/Phase%202-Complete-22c55e?style=flat-square" />
   <img src="https://img.shields.io/badge/Phase%203-Complete-22c55e?style=flat-square" />
-  <img src="https://img.shields.io/badge/Phase%204-Planned-94a3b8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Phase%204-Complete-22c55e?style=flat-square" />
   <img src="https://img.shields.io/badge/Phase%205-Planned-94a3b8?style=flat-square" />
   <img src="https://img.shields.io/badge/Phase%206-Planned-94a3b8?style=flat-square" />
   <img src="https://img.shields.io/badge/Phase%207-Planned-94a3b8?style=flat-square" />
@@ -18,7 +18,7 @@
 Phase 1 ──── Phase 2 ──── Phase 3 ──── Phase 4 ──── Phase 5 ──── Phase 6 ──── Phase 7
   CRUD       Analytics   Migrations    Perf &       Ingestion    Extended      Auth
   APIs       Metrics     & Testing     Observ.      Pipeline     Analytics
-  ✅ Done     ✅ Done      ✅ Done      ⬜ Planned   ⬜ Planned   ⬜ Planned   ⬜ Planned
+  ✅ Done     ✅ Done      ✅ Done      ✅ Done     ⬜ Planned   ⬜ Planned   ⬜ Planned
 ```
 
 ---
@@ -74,19 +74,37 @@ Phase 1 ──── Phase 2 ──── Phase 3 ──── Phase 4 ───
 
 ---
 
-## ⬜ Phase 4 — Query Performance & Observability
+## ✅ Frontend Dashboard
+
+> Vanilla SPA served as FastAPI static files — zero build tooling.
+
+| # | Item | Status |
+|---|------|--------|
+| 1 | Deep-navy design system with teal/blue accents (CSS custom properties) | ✅ |
+| 2 | CSS Grid layout — fixed sidebar + scrollable main area | ✅ |
+| 3 | Dashboard — summary stat cards + recent matches grid | ✅ |
+| 4 | Players page — search/filter + card grid + metrics modal | ✅ |
+| 5 | Teams page — card grid with emblem and meta | ✅ |
+| 6 | Matches page — search by competition/team + score cards | ✅ |
+| 7 | Player metrics modal — animated metric bars + performance index | ✅ |
+| 8 | API health status dot in sidebar | ✅ |
+| 9 | Hash-based SPA routing, skeleton loading, responsive breakpoints | ✅ |
+
+---
+
+## ✅ Phase 4 — Query Performance & Observability
 
 > Engineering depth: profiling, optimisation, structured logging.
 
-| # | Item |
-|---|------|
-| 1 | SQLAlchemy query profiling (echo mode + `EXPLAIN ANALYZE` integration) |
-| 2 | Composite indexes where beneficial (e.g. `player_id + match_id` on stats) |
-| 3 | Eager loading for relational queries to eliminate N+1 patterns |
-| 4 | Structured JSON logging with `structlog` |
-| 5 | Request ID middleware for traceability |
-| 6 | `/health` endpoint with live database connectivity check |
-| 7 | Per-request query timing logged at DEBUG level |
+| # | Item | Status |
+|---|------|--------|
+| 1 | SQLAlchemy query profiling (echo mode + `EXPLAIN ANALYZE` integration) | ✅ |
+| 2 | Composite indexes where beneficial (e.g. `player_id + match_id` on stats) | ✅ |
+| 3 | Eager loading for relational queries to eliminate N+1 patterns | ✅ |
+| 4 | Structured JSON logging with `structlog` | ✅ |
+| 5 | Request ID middleware for traceability | ✅ |
+| 6 | `/health` endpoint with live database connectivity check | ✅ |
+| 7 | Per-request query timing logged at DEBUG level | ✅ |
 
 ---
 
